@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T09:44:15.822Z",
+  "atualizadoEm": "2026-11-29T09:45:41.267Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -57,9 +57,19 @@
       "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BR",
       "assinatura": [
         {
+          "id": 1899,
+          "nome": "HBO Max",
+          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+        },
+        {
           "id": 484,
           "nome": "Claro tv+",
           "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
+        {
+          "id": 1825,
+          "nome": "HBO Max Amazon Channel",
+          "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
         }
       ],
       "aluguel": [],
@@ -6764,6 +6774,11 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
