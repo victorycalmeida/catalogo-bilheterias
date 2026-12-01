@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T10:10:52.533Z",
+  "atualizadoEm": "2026-12-01T11:12:49.618Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -2780,11 +2780,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
@@ -2875,6 +2870,11 @@
       "poster": "/iTP3mMw0AoqmScYzDoMmYeKxYe.jpg",
       "link": "https://www.themoviedb.org/movie/438148-minions-the-rise-of-gru/watch?locale=BR",
       "assinatura": [
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
         {
           "id": 2156,
           "nome": "Telecine Amazon Channel",
@@ -3673,11 +3673,6 @@
       "link": "https://www.themoviedb.org/movie/120-the-lord-of-the-rings-the-fellowship-of-the-ring/watch?locale=BR",
       "assinatura": [
         {
-          "id": 8,
-          "nome": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        },
-        {
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
@@ -3691,11 +3686,6 @@
           "id": 1899,
           "nome": "HBO Max",
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-        },
-        {
-          "id": 1796,
-          "nome": "Netflix Standard with Ads",
-          "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
         },
         {
           "id": 1825,
@@ -3844,6 +3834,11 @@
           "id": 2161,
           "nome": "Sony One Amazon Channel",
           "logo": "/COoISLyfBkZ9Vgr5NbjmnxacSb.png"
+        },
+        {
+          "id": 1889,
+          "nome": "Universal+ Amazon Channel",
+          "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png"
         },
         {
           "id": 2358,
@@ -4222,11 +4217,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
@@ -5262,7 +5252,7 @@
       "titulo": "Wicked",
       "tituloOriginal": "Wicked",
       "ano": 2024,
-      "bilheteria": 763963597,
+      "bilheteria": 764205567,
       "poster": "/qcaKkLwIXCAxJtpetVYHniCvLZj.jpg",
       "link": "https://www.themoviedb.org/movie/402431-wicked/watch?locale=BR",
       "assinatura": [
@@ -6205,11 +6195,6 @@
       "link": "https://www.themoviedb.org/movie/102382-the-amazing-spider-man-2/watch?locale=BR",
       "assinatura": [
         {
-          "id": 119,
-          "nome": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-        },
-        {
           "id": 337,
           "nome": "Disney Plus",
           "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
@@ -6238,11 +6223,6 @@
           "id": 2161,
           "nome": "Sony One Amazon Channel",
           "logo": "/COoISLyfBkZ9Vgr5NbjmnxacSb.png"
-        },
-        {
-          "id": 2100,
-          "nome": "Amazon Prime Video with Ads",
-          "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
         }
       ],
       "aluguel": [
@@ -7281,7 +7261,7 @@
       "tituloOriginal": "Justice League",
       "ano": 2017,
       "bilheteria": 661326987,
-      "poster": "/vQIwxoGxW46Skq5ipu0pBFKZTKd.jpg",
+      "poster": "/swqxoxCWiKttXjRNeq3EJmclTMp.jpg",
       "link": "https://www.themoviedb.org/movie/141052-justice-league/watch?locale=BR",
       "assinatura": [
         {
@@ -7528,6 +7508,11 @@
           "logo": "/COoISLyfBkZ9Vgr5NbjmnxacSb.png"
         },
         {
+          "id": 1889,
+          "nome": "Universal+ Amazon Channel",
+          "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png"
+        },
+        {
           "id": 2358,
           "nome": "Lionsgate+ Amazon Channel",
           "logo": "/1356slxu4QrHOMrEVDKHJXRo5sW.png"
@@ -7543,6 +7528,11 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
