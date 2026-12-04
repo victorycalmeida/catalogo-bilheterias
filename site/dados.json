@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T11:16:13.640Z",
+  "atualizadoEm": "2026-12-04T09:59:10.247Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -471,11 +471,6 @@
           "id": 1899,
           "nome": "HBO Max",
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 1796,
@@ -4549,11 +4544,6 @@
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -6619,11 +6609,6 @@
       "poster": "/xNqt1Om0IlUhDOjZRCL5ewoazVV.jpg",
       "link": "https://www.themoviedb.org/movie/385687-fast-x/watch?locale=BR",
       "assinatura": [
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
         {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
