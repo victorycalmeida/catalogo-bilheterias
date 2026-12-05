@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T09:59:10.247Z",
+  "atualizadoEm": "2026-12-05T09:45:37.228Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -3221,6 +3221,11 @@
       "link": "https://www.themoviedb.org/movie/424694-bohemian-rhapsody/watch?locale=BR",
       "assinatura": [
         {
+          "id": 119,
+          "nome": "Amazon Prime Video",
+          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+        },
+        {
           "id": 337,
           "nome": "Disney Plus",
           "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
@@ -3249,6 +3254,11 @@
           "id": 2303,
           "nome": "Paramount Plus Premium",
           "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+        },
+        {
+          "id": 2100,
+          "nome": "Amazon Prime Video with Ads",
+          "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
         },
         {
           "id": 1889,
