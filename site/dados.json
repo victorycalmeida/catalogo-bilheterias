@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T09:45:37.228Z",
+  "atualizadoEm": "2026-12-06T09:45:03.653Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -52,7 +52,7 @@
       "titulo": "Homem-Aranha: Um Novo Dia",
       "tituloOriginal": "Spider-Man: Brand New Day",
       "ano": 2026,
-      "bilheteria": 2523911242,
+      "bilheteria": 2525816776,
       "poster": "/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
       "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BR",
       "assinatura": [
@@ -709,11 +709,6 @@
       "link": "https://www.themoviedb.org/movie/502356-the-super-mario-bros-movie/watch?locale=BR",
       "assinatura": [
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
           "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png"
@@ -1109,6 +1104,11 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+        },
+        {
+          "id": 337,
+          "nome": "Disney Plus",
+          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
         },
         {
           "id": 167,
@@ -1963,6 +1963,11 @@
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
         },
         {
+          "id": 337,
+          "nome": "Disney Plus",
+          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+        },
+        {
           "id": 167,
           "nome": "Claro video",
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
@@ -2502,6 +2507,11 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+        },
+        {
+          "id": 337,
+          "nome": "Disney Plus",
+          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
         },
         {
           "id": 167,
@@ -4554,6 +4564,11 @@
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
         },
         {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
+        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -5638,11 +5653,6 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 2161,
