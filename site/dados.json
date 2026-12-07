@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T09:45:03.653Z",
+  "atualizadoEm": "2026-12-07T10:06:32.764Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -52,7 +52,7 @@
       "titulo": "Homem-Aranha: Um Novo Dia",
       "tituloOriginal": "Spider-Man: Brand New Day",
       "ano": 2026,
-      "bilheteria": 2525816776,
+      "bilheteria": 2533083000,
       "poster": "/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
       "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BR",
       "assinatura": [
@@ -2457,6 +2457,11 @@
       "poster": "/s8BefU3RIJrfipTpsDtOiatlp8j.jpg",
       "link": "https://www.themoviedb.org/movie/519182-despicable-me-4/watch?locale=BR",
       "assinatura": [
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
         {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
@@ -7256,11 +7261,6 @@
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 2156,
           "nome": "Telecine Amazon Channel",
           "logo": "/jRpdu5KkWx8ZvPCmBY5c4YHhWuK.png"
@@ -7595,11 +7595,6 @@
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 2161,
           "nome": "Sony One Amazon Channel",
           "logo": "/COoISLyfBkZ9Vgr5NbjmnxacSb.png"
@@ -7924,11 +7919,6 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 2156,
