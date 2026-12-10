@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T10:37:04.169Z",
+  "atualizadoEm": "2026-12-10T10:39:47.286Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -6209,7 +6209,7 @@
       "posicao": 152,
       "tmdbId": 346364,
       "titulo": "It: A Coisa",
-      "tituloOriginal": "It",
+      "tituloOriginal": "IT",
       "ano": 2017,
       "bilheteria": 719766009,
       "poster": "/uYxz0lIiNgErrPhQbSjUdwYxtFc.jpg",
@@ -7276,11 +7276,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
@@ -7288,11 +7283,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ]
     },
