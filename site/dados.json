@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T10:33:45.865Z",
+  "atualizadoEm": "2026-12-12T10:10:35.329Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -300,7 +300,7 @@
       "titulo": "A Odisseia",
       "tituloOriginal": "The Odyssey",
       "ano": 2026,
-      "bilheteria": 1804589435,
+      "bilheteria": 1806999435,
       "poster": "/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg",
       "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=BR",
       "assinatura": [
@@ -2398,6 +2398,19 @@
     },
     {
       "posicao": 66,
+      "tmdbId": 1875551,
+      "titulo": "הרצלללל",
+      "tituloOriginal": "הרצלללל",
+      "ano": null,
+      "bilheteria": 1000000000,
+      "poster": null,
+      "link": "https://www.themoviedb.org/movie/1875551",
+      "assinatura": [],
+      "aluguel": [],
+      "compra": []
+    },
+    {
+      "posicao": 67,
       "tmdbId": 353486,
       "titulo": "Jumanji: Bem-Vindo à Selva",
       "tituloOriginal": "Jumanji: Welcome to the Jungle",
@@ -2448,7 +2461,7 @@
       ]
     },
     {
-      "posicao": 67,
+      "posicao": 68,
       "tmdbId": 519182,
       "titulo": "Meu Malvado Favorito 4",
       "tituloOriginal": "Despicable Me 4",
@@ -2499,7 +2512,7 @@
       ]
     },
     {
-      "posicao": 68,
+      "posicao": 69,
       "tmdbId": 93456,
       "titulo": "Meu Malvado Favorito 2",
       "tituloOriginal": "Despicable Me 2",
@@ -2575,7 +2588,7 @@
       ]
     },
     {
-      "posicao": 69,
+      "posicao": 70,
       "tmdbId": 278927,
       "titulo": "Mogli: O Menino Lobo",
       "tituloOriginal": "The Jungle Book",
@@ -2594,7 +2607,7 @@
       "compra": []
     },
     {
-      "posicao": 70,
+      "posicao": 71,
       "tmdbId": 285,
       "titulo": "Piratas do Caribe: No Fim do Mundo",
       "tituloOriginal": "Pirates of the Caribbean: At World's End",
@@ -2613,7 +2626,7 @@
       "compra": []
     },
     {
-      "posicao": 71,
+      "posicao": 72,
       "tmdbId": 950387,
       "titulo": "Um Filme Minecraft",
       "tituloOriginal": "A Minecraft Movie",
@@ -2674,7 +2687,7 @@
       ]
     },
     {
-      "posicao": 72,
+      "posicao": 73,
       "tmdbId": 57158,
       "titulo": "O Hobbit: A Desolação de Smaug",
       "tituloOriginal": "The Hobbit: The Desolation of Smaug",
@@ -2725,7 +2738,7 @@
       ]
     },
     {
-      "posicao": 73,
+      "posicao": 74,
       "tmdbId": 122917,
       "titulo": "O Hobbit: A Batalha dos Cinco Exércitos",
       "tituloOriginal": "The Hobbit: The Battle of the Five Armies",
@@ -2776,7 +2789,7 @@
       ]
     },
     {
-      "posicao": 74,
+      "posicao": 75,
       "tmdbId": 453395,
       "titulo": "Doutor Estranho no Multiverso da Loucura",
       "tituloOriginal": "Doctor Strange in the Multiverse of Madness",
@@ -2795,7 +2808,7 @@
       "compra": []
     },
     {
-      "posicao": 75,
+      "posicao": 76,
       "tmdbId": 12444,
       "titulo": "Harry Potter e as Relíquias da Morte - Parte 1",
       "tituloOriginal": "Harry Potter and the Deathly Hallows: Part 1",
@@ -2856,7 +2869,7 @@
       ]
     },
     {
-      "posicao": 76,
+      "posicao": 77,
       "tmdbId": 872585,
       "titulo": "Oppenheimer",
       "tituloOriginal": "Oppenheimer",
@@ -2902,7 +2915,7 @@
       ]
     },
     {
-      "posicao": 77,
+      "posicao": 78,
       "tmdbId": 12,
       "titulo": "Procurando Nemo",
       "tituloOriginal": "Finding Nemo",
@@ -2921,7 +2934,7 @@
       "compra": []
     },
     {
-      "posicao": 78,
+      "posicao": 79,
       "tmdbId": 438148,
       "titulo": "Minions 2: A Origem de Gru",
       "tituloOriginal": "Minions: The Rise of Gru",
@@ -2977,7 +2990,7 @@
       ]
     },
     {
-      "posicao": 79,
+      "posicao": 80,
       "tmdbId": 675,
       "titulo": "Harry Potter e a Ordem da Fênix",
       "tituloOriginal": "Harry Potter and the Order of the Phoenix",
@@ -3038,7 +3051,7 @@
       ]
     },
     {
-      "posicao": 80,
+      "posicao": 81,
       "tmdbId": 767,
       "titulo": "Harry Potter e o Enigma do Príncipe",
       "tituloOriginal": "Harry Potter and the Half-Blood Prince",
@@ -3099,7 +3112,7 @@
       ]
     },
     {
-      "posicao": 81,
+      "posicao": 82,
       "tmdbId": 809,
       "titulo": "Shrek 2",
       "tituloOriginal": "Shrek 2",
@@ -3165,7 +3178,7 @@
       ]
     },
     {
-      "posicao": 82,
+      "posicao": 83,
       "tmdbId": 121,
       "titulo": "O Senhor dos Anéis: As Duas Torres",
       "tituloOriginal": "The Lord of the Rings: The Two Towers",
@@ -3226,7 +3239,7 @@
       ]
     },
     {
-      "posicao": 83,
+      "posicao": 84,
       "tmdbId": 424694,
       "titulo": "Bohemian Rhapsody",
       "tituloOriginal": "Bohemian Rhapsody",
@@ -3285,7 +3298,7 @@
       "compra": []
     },
     {
-      "posicao": 84,
+      "posicao": 85,
       "tmdbId": 779029,
       "titulo": "A Batalha do Lago Changjin",
       "tituloOriginal": "长津湖",
@@ -3298,7 +3311,7 @@
       "compra": []
     },
     {
-      "posicao": 85,
+      "posicao": 86,
       "tmdbId": 674,
       "titulo": "Harry Potter e o Cálice de Fogo",
       "tituloOriginal": "Harry Potter and the Goblet of Fire",
@@ -3359,7 +3372,7 @@
       ]
     },
     {
-      "posicao": 86,
+      "posicao": 87,
       "tmdbId": 559,
       "titulo": "Homem-Aranha 3",
       "tituloOriginal": "Spider-Man 3",
@@ -3420,7 +3433,7 @@
       ]
     },
     {
-      "posicao": 87,
+      "posicao": 88,
       "tmdbId": 8355,
       "titulo": "A Era do Gelo 3",
       "tituloOriginal": "Ice Age: Dawn of the Dinosaurs",
@@ -3449,7 +3462,7 @@
       "compra": []
     },
     {
-      "posicao": 88,
+      "posicao": 89,
       "tmdbId": 315635,
       "titulo": "Homem-Aranha: De Volta ao Lar",
       "tituloOriginal": "Spider-Man: Homecoming",
@@ -3500,7 +3513,7 @@
       ]
     },
     {
-      "posicao": 89,
+      "posicao": 90,
       "tmdbId": 206647,
       "titulo": "007 Contra Spectre",
       "tituloOriginal": "Spectre",
@@ -3551,7 +3564,7 @@
       ]
     },
     {
-      "posicao": 90,
+      "posicao": 91,
       "tmdbId": 57800,
       "titulo": "A Era do Gelo 4",
       "tituloOriginal": "Ice Age: Continental Drift",
@@ -3580,7 +3593,7 @@
       "compra": []
     },
     {
-      "posicao": 91,
+      "posicao": 92,
       "tmdbId": 672,
       "titulo": "Harry Potter e a Câmara Secreta",
       "tituloOriginal": "Harry Potter and the Chamber of Secrets",
@@ -3641,7 +3654,7 @@
       ]
     },
     {
-      "posicao": 92,
+      "posicao": 93,
       "tmdbId": 328111,
       "titulo": "Pets: A Vida Secreta dos Bichos",
       "tituloOriginal": "The Secret Life of Pets",
@@ -3702,7 +3715,7 @@
       ]
     },
     {
-      "posicao": 93,
+      "posicao": 94,
       "tmdbId": 209112,
       "titulo": "Batman vs Superman: A Origem da Justiça",
       "tituloOriginal": "Batman v Superman: Dawn of Justice",
@@ -3748,7 +3761,7 @@
       ]
     },
     {
-      "posicao": 94,
+      "posicao": 95,
       "tmdbId": 120,
       "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
       "tituloOriginal": "The Lord of the Rings: The Fellowship of the Ring",
@@ -3809,7 +3822,7 @@
       ]
     },
     {
-      "posicao": 95,
+      "posicao": 96,
       "tmdbId": 452557,
       "titulo": "Lobo Guerreiro 2",
       "tituloOriginal": "战狼2",
@@ -3855,7 +3868,7 @@
       ]
     },
     {
-      "posicao": 96,
+      "posicao": 97,
       "tmdbId": 1234821,
       "titulo": "Jurassic World: Recomeço",
       "tituloOriginal": "Jurassic World Rebirth",
@@ -3901,7 +3914,7 @@
       ]
     },
     {
-      "posicao": 97,
+      "posicao": 98,
       "tmdbId": 101299,
       "titulo": "Jogos Vorazes: Em Chamas",
       "tituloOriginal": "The Hunger Games: Catching Fire",
@@ -3967,7 +3980,7 @@
       ]
     },
     {
-      "posicao": 98,
+      "posicao": 99,
       "tmdbId": 283995,
       "titulo": "Guardiões da Galáxia - Vol. 2",
       "tituloOriginal": "Guardians of the Galaxy Vol. 2",
@@ -3986,7 +3999,7 @@
       "compra": []
     },
     {
-      "posicao": 99,
+      "posicao": 100,
       "tmdbId": 505642,
       "titulo": "Pantera Negra: Wakanda para Sempre",
       "tituloOriginal": "Black Panther: Wakanda Forever",
@@ -4005,7 +4018,7 @@
       "compra": []
     },
     {
-      "posicao": 100,
+      "posicao": 101,
       "tmdbId": 150540,
       "titulo": "Divertida Mente",
       "tituloOriginal": "Inside Out",
@@ -4024,7 +4037,7 @@
       "compra": []
     },
     {
-      "posicao": 101,
+      "posicao": 102,
       "tmdbId": 335983,
       "titulo": "Venom",
       "tituloOriginal": "Venom",
@@ -4075,7 +4088,7 @@
       ]
     },
     {
-      "posicao": 102,
+      "posicao": 103,
       "tmdbId": 284053,
       "titulo": "Thor: Ragnarok",
       "tituloOriginal": "Thor: Ragnarok",
@@ -4094,7 +4107,7 @@
       "compra": []
     },
     {
-      "posicao": 103,
+      "posicao": 104,
       "tmdbId": 1895,
       "titulo": "Star Wars: Episódio III - A Vingança dos Sith",
       "tituloOriginal": "Star Wars: Episode III - Revenge of the Sith",
@@ -4113,7 +4126,7 @@
       "compra": []
     },
     {
-      "posicao": 104,
+      "posicao": 105,
       "tmdbId": 447365,
       "titulo": "Guardiões da Galáxia: Vol. 3",
       "tituloOriginal": "Guardians of the Galaxy Vol. 3",
@@ -4132,7 +4145,7 @@
       "compra": []
     },
     {
-      "posicao": 105,
+      "posicao": 106,
       "tmdbId": 27205,
       "titulo": "A Origem",
       "tituloOriginal": "Inception",
@@ -4178,7 +4191,7 @@
       ]
     },
     {
-      "posicao": 106,
+      "posicao": 107,
       "tmdbId": 8373,
       "titulo": "Transformers: A Vingança dos Derrotados",
       "tituloOriginal": "Transformers: Revenge of the Fallen",
@@ -4249,7 +4262,7 @@
       ]
     },
     {
-      "posicao": 107,
+      "posicao": 108,
       "tmdbId": 50620,
       "titulo": "A Saga Crepúsculo: Amanhecer - Parte 2",
       "tituloOriginal": "The Twilight Saga: Breaking Dawn - Part 2",
@@ -4315,7 +4328,7 @@
       ]
     },
     {
-      "posicao": 108,
+      "posicao": 109,
       "tmdbId": 353081,
       "titulo": "Missão: Impossível - Efeito Fallout",
       "tituloOriginal": "Mission: Impossible - Fallout",
@@ -4386,7 +4399,7 @@
       ]
     },
     {
-      "posicao": 109,
+      "posicao": 110,
       "tmdbId": 297762,
       "titulo": "Mulher-Maravilha",
       "tituloOriginal": "Wonder Woman",
@@ -4421,7 +4434,7 @@
       ]
     },
     {
-      "posicao": 110,
+      "posicao": 111,
       "tmdbId": 758891,
       "titulo": "你好，李焕英",
       "tituloOriginal": "你好，李焕英",
@@ -4440,7 +4453,7 @@
       "compra": []
     },
     {
-      "posicao": 111,
+      "posicao": 112,
       "tmdbId": 557,
       "titulo": "Homem-Aranha",
       "tituloOriginal": "Spider-Man",
@@ -4511,7 +4524,7 @@
       ]
     },
     {
-      "posicao": 112,
+      "posicao": 113,
       "tmdbId": 602,
       "titulo": "Independence Day",
       "tituloOriginal": "Independence Day",
@@ -4530,7 +4543,7 @@
       "compra": []
     },
     {
-      "posicao": 113,
+      "posicao": 114,
       "tmdbId": 354912,
       "titulo": "Viva: A Vida é Uma Festa",
       "tituloOriginal": "Coco",
@@ -4549,7 +4562,7 @@
       "compra": []
     },
     {
-      "posicao": 114,
+      "posicao": 115,
       "tmdbId": 259316,
       "titulo": "Animais Fantásticos e Onde Habitam",
       "tituloOriginal": "Fantastic Beasts and Where to Find Them",
@@ -4605,13 +4618,13 @@
       ]
     },
     {
-      "posicao": 115,
+      "posicao": 116,
       "tmdbId": 810,
       "titulo": "Shrek Terceiro",
       "tituloOriginal": "Shrek the Third",
       "ano": 2007,
       "bilheteria": 808310187,
-      "poster": "/iwtaaL6zXjZIZgj2w6MH16v6YSB.jpg",
+      "poster": "/abw1mIJIjG9X3xSEffE9siLcOkN.jpg",
       "link": "https://www.themoviedb.org/movie/810-shrek-the-third/watch?locale=BR",
       "assinatura": [
         {
@@ -4676,7 +4689,7 @@
       ]
     },
     {
-      "posicao": 116,
+      "posicao": 117,
       "tmdbId": 512200,
       "titulo": "Jumanji: Próxima Fase",
       "tituloOriginal": "Jumanji: The Next Level",
@@ -4727,7 +4740,7 @@
       ]
     },
     {
-      "posicao": 117,
+      "posicao": 118,
       "tmdbId": 601,
       "titulo": "E.T.: O Extraterrestre",
       "tituloOriginal": "E.T. the Extra-Terrestrial",
@@ -4773,7 +4786,7 @@
       ]
     },
     {
-      "posicao": 118,
+      "posicao": 119,
       "tmdbId": 166426,
       "titulo": "Piratas do Caribe: A Vingança de Salazar",
       "tituloOriginal": "Pirates of the Caribbean: Dead Men Tell No Tales",
@@ -4792,7 +4805,7 @@
       "compra": []
     },
     {
-      "posicao": 119,
+      "posicao": 120,
       "tmdbId": 1311031,
       "titulo": "Demon Slayer: Kimetsu no Yaiba Castelo Infinito",
       "tituloOriginal": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
@@ -4851,7 +4864,7 @@
       "compra": []
     },
     {
-      "posicao": 120,
+      "posicao": 121,
       "tmdbId": 14161,
       "titulo": "2012",
       "tituloOriginal": "2012",
@@ -4907,7 +4920,7 @@
       ]
     },
     {
-      "posicao": 121,
+      "posicao": 122,
       "tmdbId": 673,
       "titulo": "Harry Potter e o Prisioneiro de Azkaban",
       "tituloOriginal": "Harry Potter and the Prisoner of Azkaban",
@@ -4968,7 +4981,7 @@
       ]
     },
     {
-      "posicao": 122,
+      "posicao": 123,
       "tmdbId": 558,
       "titulo": "Homem-Aranha 2",
       "tituloOriginal": "Spider-Man 2",
@@ -5019,7 +5032,7 @@
       ]
     },
     {
-      "posicao": 123,
+      "posicao": 124,
       "tmdbId": 82992,
       "titulo": "Velozes & Furiosos 6",
       "tituloOriginal": "Fast & Furious 6",
@@ -5095,7 +5108,7 @@
       ]
     },
     {
-      "posicao": 124,
+      "posicao": 125,
       "tmdbId": 217,
       "titulo": "Indiana Jones e o Reino da Caveira de Cristal",
       "tituloOriginal": "Indiana Jones and the Kingdom of the Crystal Skull",
@@ -5146,7 +5159,7 @@
       ]
     },
     {
-      "posicao": 125,
+      "posicao": 126,
       "tmdbId": 383498,
       "titulo": "Deadpool 2",
       "tituloOriginal": "Deadpool 2",
@@ -5165,7 +5178,7 @@
       "compra": []
     },
     {
-      "posicao": 126,
+      "posicao": 127,
       "tmdbId": 293660,
       "titulo": "Deadpool",
       "tituloOriginal": "Deadpool",
@@ -5184,7 +5197,7 @@
       "compra": []
     },
     {
-      "posicao": 127,
+      "posicao": 128,
       "tmdbId": 11,
       "titulo": "Guerra nas Estrelas",
       "tituloOriginal": "Star Wars",
@@ -5203,7 +5216,7 @@
       "compra": []
     },
     {
-      "posicao": 128,
+      "posicao": 129,
       "tmdbId": 370172,
       "titulo": "007: Sem Tempo para Morrer",
       "tituloOriginal": "No Time to Die",
@@ -5254,7 +5267,7 @@
       ]
     },
     {
-      "posicao": 129,
+      "posicao": 130,
       "tmdbId": 118340,
       "titulo": "Guardiões da Galáxia",
       "tituloOriginal": "Guardians of the Galaxy",
@@ -5273,7 +5286,7 @@
       "compra": []
     },
     {
-      "posicao": 130,
+      "posicao": 131,
       "tmdbId": 414906,
       "titulo": "Batman",
       "tituloOriginal": "The Batman",
@@ -5324,7 +5337,7 @@
       ]
     },
     {
-      "posicao": 131,
+      "posicao": 132,
       "tmdbId": 402431,
       "titulo": "Wicked",
       "tituloOriginal": "Wicked",
@@ -5375,7 +5388,7 @@
       ]
     },
     {
-      "posicao": 132,
+      "posicao": 133,
       "tmdbId": 8587,
       "titulo": "O Rei Leão",
       "tituloOriginal": "The Lion King",
@@ -5394,7 +5407,7 @@
       "compra": []
     },
     {
-      "posicao": 133,
+      "posicao": 134,
       "tmdbId": 616037,
       "titulo": "Thor: Amor e Trovão",
       "tituloOriginal": "Thor: Love and Thunder",
@@ -5413,7 +5426,7 @@
       "compra": []
     },
     {
-      "posicao": 134,
+      "posicao": 135,
       "tmdbId": 384018,
       "titulo": "Velozes & Furiosos: Hobbs & Shaw",
       "tituloOriginal": "Fast & Furious Presents: Hobbs & Shaw",
@@ -5499,7 +5512,7 @@
       ]
     },
     {
-      "posicao": 135,
+      "posicao": 136,
       "tmdbId": 591,
       "titulo": "O Código da Vinci",
       "tituloOriginal": "The Da Vinci Code",
@@ -5555,7 +5568,7 @@
       ]
     },
     {
-      "posicao": 136,
+      "posicao": 137,
       "tmdbId": 1930,
       "titulo": "O Espetacular Homem-Aranha",
       "tituloOriginal": "The Amazing Spider-Man",
@@ -5621,7 +5634,7 @@
       ]
     },
     {
-      "posicao": 137,
+      "posicao": 138,
       "tmdbId": 102651,
       "titulo": "Malévola",
       "tituloOriginal": "Maleficent",
@@ -5640,7 +5653,7 @@
       "compra": []
     },
     {
-      "posicao": 138,
+      "posicao": 139,
       "tmdbId": 131631,
       "titulo": "Jogos Vorazes: A Esperança - Parte 1",
       "tituloOriginal": "The Hunger Games: Mockingjay - Part 1",
@@ -5701,7 +5714,7 @@
       ]
     },
     {
-      "posicao": 139,
+      "posicao": 140,
       "tmdbId": 10192,
       "titulo": "Shrek Para Sempre",
       "tituloOriginal": "Shrek Forever After",
@@ -5772,7 +5785,63 @@
       ]
     },
     {
-      "posicao": 140,
+      "posicao": 141,
+      "tmdbId": 297761,
+      "titulo": "Esquadrão Suicida",
+      "tituloOriginal": "Suicide Squad",
+      "ano": 2016,
+      "bilheteria": 749200054,
+      "poster": "/6hU2HAUpgBZ295sYzSkr8F5VxbS.jpg",
+      "link": "https://www.themoviedb.org/movie/297761-suicide-squad/watch?locale=BR",
+      "assinatura": [
+        {
+          "id": 1899,
+          "nome": "HBO Max",
+          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+        },
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
+        {
+          "id": 1825,
+          "nome": "HBO Max Amazon Channel",
+          "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+        },
+        {
+          "id": 1889,
+          "nome": "Universal+ Amazon Channel",
+          "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png"
+        }
+      ],
+      "aluguel": [
+        {
+          "id": 2,
+          "nome": "Apple TV Store",
+          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+        }
+      ],
+      "compra": [
+        {
+          "id": 2,
+          "nome": "Apple TV Store",
+          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+        }
+      ]
+    },
+    {
+      "posicao": 142,
       "tmdbId": 127585,
       "titulo": "X-Men: Dias de um Futuro Esquecido",
       "tituloOriginal": "X-Men: Days of Future Past",
@@ -5791,7 +5860,7 @@
       "compra": []
     },
     {
-      "posicao": 141,
+      "posicao": 143,
       "tmdbId": 80321,
       "titulo": "Madagascar 3: Os Procurados",
       "tituloOriginal": "Madagascar 3: Europe's Most Wanted",
@@ -5847,7 +5916,7 @@
       ]
     },
     {
-      "posicao": 142,
+      "posicao": 144,
       "tmdbId": 157336,
       "titulo": "Interestelar",
       "tituloOriginal": "Interstellar",
@@ -5882,11 +5951,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
@@ -5894,16 +5958,11 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ]
     },
     {
-      "posicao": 143,
+      "posicao": 145,
       "tmdbId": 411,
       "titulo": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
       "tituloOriginal": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
@@ -5927,7 +5986,7 @@
       "compra": []
     },
     {
-      "posicao": 144,
+      "posicao": 146,
       "tmdbId": 62211,
       "titulo": "Universidade Monstros",
       "tituloOriginal": "Monsters University",
@@ -5946,7 +6005,7 @@
       "compra": []
     },
     {
-      "posicao": 145,
+      "posicao": 147,
       "tmdbId": 615453,
       "titulo": "Ne Zha",
       "tituloOriginal": "哪吒之魔童降世",
@@ -5959,7 +6018,7 @@
       "compra": []
     },
     {
-      "posicao": 146,
+      "posicao": 148,
       "tmdbId": 604,
       "titulo": "Matrix Reloaded",
       "tituloOriginal": "The Matrix Reloaded",
@@ -6005,7 +6064,7 @@
       ]
     },
     {
-      "posicao": 147,
+      "posicao": 149,
       "tmdbId": 14160,
       "titulo": "Up: Altas Aventuras",
       "tituloOriginal": "Up",
@@ -6024,7 +6083,7 @@
       "compra": []
     },
     {
-      "posicao": 148,
+      "posicao": 150,
       "tmdbId": 385128,
       "titulo": "Velozes & Furiosos 9",
       "tituloOriginal": "F9",
@@ -6090,7 +6149,7 @@
       ]
     },
     {
-      "posicao": 149,
+      "posicao": 151,
       "tmdbId": 49047,
       "titulo": "Gravidade",
       "tituloOriginal": "Gravity",
@@ -6131,7 +6190,7 @@
       ]
     },
     {
-      "posicao": 150,
+      "posicao": 152,
       "tmdbId": 762509,
       "titulo": "Mufasa: O Rei Leão",
       "tituloOriginal": "Mufasa: The Lion King",
@@ -6150,7 +6209,7 @@
       "compra": []
     },
     {
-      "posicao": 151,
+      "posicao": 153,
       "tmdbId": 346364,
       "titulo": "It: A Coisa",
       "tituloOriginal": "IT",
@@ -6206,7 +6265,7 @@
       ]
     },
     {
-      "posicao": 152,
+      "posicao": 154,
       "tmdbId": 102382,
       "titulo": "O Espetacular Homem-Aranha 2: A Ameaça de Electro",
       "tituloOriginal": "The Amazing Spider-Man 2",
@@ -6272,7 +6331,7 @@
       ]
     },
     {
-      "posicao": 153,
+      "posicao": 155,
       "tmdbId": 693134,
       "titulo": "Duna: Parte Dois",
       "tituloOriginal": "Dune: Part Two",
@@ -6323,7 +6382,7 @@
       ]
     },
     {
-      "posicao": 154,
+      "posicao": 156,
       "tmdbId": 100402,
       "titulo": "Capitão América: O Soldado Invernal",
       "tituloOriginal": "Captain America: The Winter Soldier",
@@ -6342,7 +6401,7 @@
       "compra": []
     },
     {
-      "posicao": 155,
+      "posicao": 157,
       "tmdbId": 50619,
       "titulo": "A Saga Crepúsculo: Amanhecer - Parte 1",
       "tituloOriginal": "The Twilight Saga: Breaking Dawn - Part 1",
@@ -6408,7 +6467,7 @@
       ]
     },
     {
-      "posicao": 156,
+      "posicao": 158,
       "tmdbId": 119450,
       "titulo": "Planeta dos Macacos: O Confronto",
       "tituloOriginal": "Dawn of the Planet of the Apes",
@@ -6427,7 +6486,7 @@
       "compra": []
     },
     {
-      "posicao": 157,
+      "posicao": 159,
       "tmdbId": 18239,
       "titulo": "A Saga Crepúsculo: Lua Nova",
       "tituloOriginal": "The Twilight Saga: New Moon",
@@ -6493,7 +6552,7 @@
       ]
     },
     {
-      "posicao": 158,
+      "posicao": 160,
       "tmdbId": 1858,
       "titulo": "Transformers",
       "tituloOriginal": "Transformers",
@@ -6564,7 +6623,7 @@
       ]
     },
     {
-      "posicao": 159,
+      "posicao": 161,
       "tmdbId": 385687,
       "titulo": "Velozes & Furiosos 10",
       "tituloOriginal": "Fast X",
@@ -6610,7 +6669,7 @@
       ]
     },
     {
-      "posicao": 160,
+      "posicao": 162,
       "tmdbId": 24021,
       "titulo": "A Saga Crepúsculo: Eclipse",
       "tituloOriginal": "The Twilight Saga: Eclipse",
@@ -6666,7 +6725,7 @@
       ]
     },
     {
-      "posicao": 161,
+      "posicao": 163,
       "tmdbId": 56292,
       "titulo": "Missão: Impossível - Protocolo Fantasma",
       "tituloOriginal": "Mission: Impossible - Ghost Protocol",
@@ -6737,7 +6796,7 @@
       ]
     },
     {
-      "posicao": 162,
+      "posicao": 164,
       "tmdbId": 70160,
       "titulo": "Jogos Vorazes",
       "tituloOriginal": "The Hunger Games",
@@ -6788,7 +6847,7 @@
       ]
     },
     {
-      "posicao": 163,
+      "posicao": 165,
       "tmdbId": 1314481,
       "titulo": "O Diabo Veste Prada 2",
       "tituloOriginal": "The Devil Wears Prada 2",
@@ -6807,7 +6866,7 @@
       "compra": []
     },
     {
-      "posicao": 164,
+      "posicao": 166,
       "tmdbId": 569094,
       "titulo": "Homem-Aranha: Através do Aranhaverso",
       "tituloOriginal": "Spider-Man: Across the Spider-Verse",
@@ -6858,7 +6917,7 @@
       ]
     },
     {
-      "posicao": 165,
+      "posicao": 167,
       "tmdbId": 277834,
       "titulo": "Moana: Um Mar de Aventuras",
       "tituloOriginal": "Moana",
@@ -6877,7 +6936,7 @@
       "compra": []
     },
     {
-      "posicao": 166,
+      "posicao": 168,
       "tmdbId": 602666,
       "titulo": "Detetive Chinatown 3",
       "tituloOriginal": "唐人街探案3",
@@ -6890,7 +6949,7 @@
       "compra": []
     },
     {
-      "posicao": 167,
+      "posicao": 169,
       "tmdbId": 687163,
       "titulo": "Devoradores de Estrelas",
       "tituloOriginal": "Project Hail Mary",
@@ -6951,7 +7010,7 @@
       ]
     },
     {
-      "posicao": 168,
+      "posicao": 170,
       "tmdbId": 177677,
       "titulo": "Missão: Impossível - Nação Secreta",
       "tituloOriginal": "Mission: Impossible - Rogue Nation",
@@ -7022,7 +7081,7 @@
       ]
     },
     {
-      "posicao": 169,
+      "posicao": 171,
       "tmdbId": 13,
       "titulo": "Forrest Gump: O Contador de Histórias",
       "tituloOriginal": "Forrest Gump",
@@ -7073,7 +7132,7 @@
       ]
     },
     {
-      "posicao": 170,
+      "posicao": 172,
       "tmdbId": 284052,
       "titulo": "Doutor Estranho",
       "tituloOriginal": "Doctor Strange",
@@ -7092,7 +7151,7 @@
       "compra": []
     },
     {
-      "posicao": 171,
+      "posicao": 173,
       "tmdbId": 1066298,
       "titulo": "Rio de Sangue",
       "tituloOriginal": "满江红",
@@ -7105,7 +7164,7 @@
       "compra": []
     },
     {
-      "posicao": 172,
+      "posicao": 174,
       "tmdbId": 745,
       "titulo": "O Sexto Sentido",
       "tituloOriginal": "The Sixth Sense",
@@ -7134,7 +7193,7 @@
       "compra": []
     },
     {
-      "posicao": 173,
+      "posicao": 175,
       "tmdbId": 49521,
       "titulo": "O Homem de Aço",
       "tituloOriginal": "Man of Steel",
@@ -7180,7 +7239,7 @@
       ]
     },
     {
-      "posicao": 174,
+      "posicao": 176,
       "tmdbId": 49444,
       "titulo": "Kung Fu Panda 2",
       "tituloOriginal": "Kung Fu Panda 2",
@@ -7241,7 +7300,7 @@
       ]
     },
     {
-      "posicao": 175,
+      "posicao": 177,
       "tmdbId": 842675,
       "titulo": "Terra à Deriva 2: Destino",
       "tituloOriginal": "流浪地球2",
@@ -7276,7 +7335,7 @@
       ]
     },
     {
-      "posicao": 176,
+      "posicao": 178,
       "tmdbId": 141052,
       "titulo": "Liga da Justiça",
       "tituloOriginal": "Justice League",
@@ -7332,7 +7391,7 @@
       ]
     },
     {
-      "posicao": 177,
+      "posicao": 179,
       "tmdbId": 950,
       "titulo": "A Era do Gelo 2",
       "tituloOriginal": "Ice Age: The Meltdown",
@@ -7361,7 +7420,7 @@
       "compra": []
     },
     {
-      "posicao": 178,
+      "posicao": 180,
       "tmdbId": 177572,
       "titulo": "Operação Big Hero",
       "tituloOriginal": "Big Hero 6",
@@ -7380,7 +7439,7 @@
       "compra": []
     },
     {
-      "posicao": 179,
+      "posicao": 181,
       "tmdbId": 1462229,
       "titulo": "Pegasus 3",
       "tituloOriginal": "飞驰人生3",
@@ -7393,7 +7452,7 @@
       "compra": []
     },
     {
-      "posicao": 180,
+      "posicao": 182,
       "tmdbId": 22,
       "titulo": "Piratas do Caribe: A Maldição do Pérola Negra",
       "tituloOriginal": "Pirates of the Caribbean: The Curse of the Black Pearl",
@@ -7412,7 +7471,7 @@
       "compra": []
     },
     {
-      "posicao": 181,
+      "posicao": 183,
       "tmdbId": 338952,
       "titulo": "Animais Fantásticos: Os Crimes de Grindelwald",
       "tituloOriginal": "Fantastic Beasts: The Crimes of Grindelwald",
@@ -7468,7 +7527,7 @@
       ]
     },
     {
-      "posicao": 182,
+      "posicao": 184,
       "tmdbId": 41154,
       "titulo": "MIB - Homens de Preto III",
       "tituloOriginal": "Men in Black 3",
@@ -7519,7 +7578,7 @@
       ]
     },
     {
-      "posicao": 183,
+      "posicao": 185,
       "tmdbId": 131634,
       "titulo": "Jogos Vorazes: A Esperança - O Final",
       "tituloOriginal": "The Hunger Games: Mockingjay - Part 2",
@@ -7580,7 +7639,7 @@
       ]
     },
     {
-      "posicao": 184,
+      "posicao": 186,
       "tmdbId": 585,
       "titulo": "Monstros S.A.",
       "tituloOriginal": "Monsters, Inc.",
@@ -7599,7 +7658,7 @@
       "compra": []
     },
     {
-      "posicao": 185,
+      "posicao": 187,
       "tmdbId": 1894,
       "titulo": "Star Wars: Episódio II - Ataque dos Clones",
       "tituloOriginal": "Star Wars: Episode II - Attack of the Clones",
@@ -7618,7 +7677,7 @@
       "compra": []
     },
     {
-      "posicao": 186,
+      "posicao": 188,
       "tmdbId": 76338,
       "titulo": "Thor: O Mundo Sombrio",
       "tituloOriginal": "Thor: The Dark World",
@@ -7637,7 +7696,7 @@
       "compra": []
     },
     {
-      "posicao": 187,
+      "posicao": 189,
       "tmdbId": 1087192,
       "titulo": "Como Treinar o Seu Dragão",
       "tituloOriginal": "How to Train Your Dragon",
@@ -7683,7 +7742,7 @@
       ]
     },
     {
-      "posicao": 188,
+      "posicao": 190,
       "tmdbId": 787699,
       "titulo": "Wonka",
       "tituloOriginal": "Wonka",
@@ -7734,7 +7793,7 @@
       ]
     },
     {
-      "posicao": 189,
+      "posicao": 191,
       "tmdbId": 335797,
       "titulo": "Sing - Quem Canta Seus Males Espanta",
       "tituloOriginal": "Sing",
@@ -7805,7 +7864,7 @@
       ]
     },
     {
-      "posicao": 190,
+      "posicao": 192,
       "tmdbId": 911430,
       "titulo": "F1: O Filme",
       "tituloOriginal": "F1",
@@ -7840,7 +7899,7 @@
       ]
     },
     {
-      "posicao": 191,
+      "posicao": 193,
       "tmdbId": 9502,
       "titulo": "Kung Fu Panda",
       "tituloOriginal": "Kung Fu Panda",
@@ -7896,7 +7955,7 @@
       ]
     },
     {
-      "posicao": 192,
+      "posicao": 194,
       "tmdbId": 9806,
       "titulo": "Os Incríveis",
       "tituloOriginal": "The Incredibles",
@@ -7915,7 +7974,7 @@
       "compra": []
     },
     {
-      "posicao": 193,
+      "posicao": 195,
       "tmdbId": 286217,
       "titulo": "Perdido em Marte",
       "tituloOriginal": "The Martian",
@@ -7934,7 +7993,7 @@
       "compra": []
     },
     {
-      "posicao": 194,
+      "posicao": 196,
       "tmdbId": 8960,
       "titulo": "Hancock",
       "tituloOriginal": "Hancock",
@@ -7995,7 +8054,7 @@
       ]
     },
     {
-      "posicao": 195,
+      "posicao": 197,
       "tmdbId": 928123,
       "titulo": "长津湖之水门桥",
       "tituloOriginal": "长津湖之水门桥",
@@ -8008,7 +8067,7 @@
       "compra": []
     },
     {
-      "posicao": 196,
+      "posicao": 198,
       "tmdbId": 51497,
       "titulo": "Velozes & Furiosos 5: Operação Rio",
       "tituloOriginal": "Fast Five",
@@ -8084,7 +8143,7 @@
       ]
     },
     {
-      "posicao": 197,
+      "posicao": 199,
       "tmdbId": 10138,
       "titulo": "Homem de Ferro 2",
       "tituloOriginal": "Iron Man 2",
@@ -8103,7 +8162,7 @@
       "compra": []
     },
     {
-      "posicao": 198,
+      "posicao": 200,
       "tmdbId": 2062,
       "titulo": "Ratatouille",
       "tituloOriginal": "Ratatouille",
@@ -8120,96 +8179,6 @@
       ],
       "aluguel": [],
       "compra": []
-    },
-    {
-      "posicao": 199,
-      "tmdbId": 363088,
-      "titulo": "Homem-Formiga e a Vespa",
-      "tituloOriginal": "Ant-Man and the Wasp",
-      "ano": 2018,
-      "bilheteria": 622674139,
-      "poster": "/5BKRuGVxx8qsB7WGSJ0oWRCHsgN.jpg",
-      "link": "https://www.themoviedb.org/movie/363088-ant-man-and-the-wasp/watch?locale=BR",
-      "assinatura": [
-        {
-          "id": 337,
-          "nome": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-        }
-      ],
-      "aluguel": [],
-      "compra": []
-    },
-    {
-      "posicao": 200,
-      "tmdbId": 82702,
-      "titulo": "Como Treinar o seu Dragão 2",
-      "tituloOriginal": "How to Train Your Dragon 2",
-      "ano": 2014,
-      "bilheteria": 621537519,
-      "poster": "/bj6DeGQeaJa3ert4bjCBqLSZdHz.jpg",
-      "link": "https://www.themoviedb.org/movie/82702-how-to-train-your-dragon-2/watch?locale=BR",
-      "assinatura": [
-        {
-          "id": 8,
-          "nome": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        },
-        {
-          "id": 119,
-          "nome": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-        },
-        {
-          "id": 1796,
-          "nome": "Netflix Standard with Ads",
-          "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-        },
-        {
-          "id": 2156,
-          "nome": "Telecine Amazon Channel",
-          "logo": "/jRpdu5KkWx8ZvPCmBY5c4YHhWuK.png"
-        },
-        {
-          "id": 2100,
-          "nome": "Amazon Prime Video with Ads",
-          "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-        },
-        {
-          "id": 1889,
-          "nome": "Universal+ Amazon Channel",
-          "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png"
-        }
-      ],
-      "aluguel": [
-        {
-          "id": 167,
-          "nome": "Claro video",
-          "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
-        },
-        {
-          "id": 2,
-          "nome": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-        }
-      ],
-      "compra": [
-        {
-          "id": 2,
-          "nome": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-        }
-      ]
     }
   ]
 }
