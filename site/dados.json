@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T10:10:35.329Z",
+  "atualizadoEm": "2026-12-13T10:18:45.805Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -2114,11 +2114,6 @@
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 2100,
           "nome": "Amazon Prime Video with Ads",
           "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
@@ -2470,11 +2465,6 @@
       "poster": "/s8BefU3RIJrfipTpsDtOiatlp8j.jpg",
       "link": "https://www.themoviedb.org/movie/519182-despicable-me-4/watch?locale=BR",
       "assinatura": [
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
         {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
@@ -5951,6 +5941,11 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
@@ -5958,6 +5953,11 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ]
     },
