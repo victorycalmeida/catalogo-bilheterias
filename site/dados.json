@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T10:45:31.304Z",
+  "atualizadoEm": "2026-12-15T10:34:36.376Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -3125,6 +3125,11 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
+        },
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 2156,
