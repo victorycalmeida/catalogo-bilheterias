@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T09:42:58.445Z",
+  "atualizadoEm": "2026-12-17T09:38:44.164Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -2462,6 +2462,11 @@
       "poster": "/s8BefU3RIJrfipTpsDtOiatlp8j.jpg",
       "link": "https://www.themoviedb.org/movie/519182-despicable-me-4/watch?locale=BR",
       "assinatura": [
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
         {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
