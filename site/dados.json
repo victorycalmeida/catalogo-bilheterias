@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T09:38:44.164Z",
+  "atualizadoEm": "2026-12-18T09:38:07.306Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -147,11 +147,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
@@ -357,11 +352,6 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-        },
-        {
-          "id": 337,
-          "nome": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
         },
         {
           "id": 1899,
@@ -708,6 +698,11 @@
       "poster": "/ij8sapIEbLf2g8npOu6XgsQS2w0.jpg",
       "link": "https://www.themoviedb.org/movie/502356-the-super-mario-bros-movie/watch?locale=BR",
       "assinatura": [
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
         {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
@@ -1114,11 +1109,6 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 2156,
@@ -1802,11 +1792,6 @@
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
         },
         {
-          "id": 337,
-          "nome": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-        },
-        {
           "id": 1899,
           "nome": "HBO Max",
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
@@ -1981,11 +1966,6 @@
           "id": 1899,
           "nome": "HBO Max",
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 1825,
@@ -3251,11 +3231,6 @@
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
         },
         {
-          "id": 337,
-          "nome": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-        },
-        {
           "id": 531,
           "nome": "Paramount Plus",
           "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
@@ -3516,7 +3491,7 @@
       "tituloOriginal": "Spectre",
       "ano": 2015,
       "bilheteria": 880707597,
-      "poster": "/vetwfKSMJ1yqfuI98k6XExu7GFH.jpg",
+      "poster": "/7qUy7podv41jcj0tOvJNwh6700A.jpg",
       "link": "https://www.themoviedb.org/movie/206647-spectre/watch?locale=BR",
       "assinatura": [
         {
@@ -3664,11 +3639,6 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-        },
-        {
-          "id": 337,
-          "nome": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
         },
         {
           "id": 167,
@@ -4331,7 +4301,7 @@
       "tituloOriginal": "Mission: Impossible - Fallout",
       "ano": 2018,
       "bilheteria": 824171374,
-      "poster": "/i273qQubszItr11lQNMFWnYP4J1.jpg",
+      "poster": "/mm1HUXwt1o2SnNmczIU2Outwscp.jpg",
       "link": "https://www.themoviedb.org/movie/353081-mission-impossible-fallout/watch?locale=BR",
       "assinatura": [
         {
@@ -6349,7 +6319,7 @@
       "tituloOriginal": "Dune: Part Two",
       "ano": 2024,
       "bilheteria": 714844358,
-      "poster": "/VMy4UGsI2u3f4fALGeCqCdsQBb.jpg",
+      "poster": "/8LJJjLjAzAwXS40S5mx79PJ2jSs.jpg",
       "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=BR",
       "assinatura": [
         {
