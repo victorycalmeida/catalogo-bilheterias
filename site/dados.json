@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T09:38:07.306Z",
+  "atualizadoEm": "2026-12-19T14:51:36.852Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -127,6 +127,11 @@
           "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
         },
         {
+          "id": 119,
+          "nome": "Amazon Prime Video",
+          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+        },
+        {
           "id": 47,
           "nome": "Looke",
           "logo": "/jsAseYgBGuHRkl0sJs9AAQHHU8P.png"
@@ -140,6 +145,11 @@
           "id": 1796,
           "nome": "Netflix Standard with Ads",
           "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+        },
+        {
+          "id": 2100,
+          "nome": "Amazon Prime Video with Ads",
+          "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
         }
       ],
       "aluguel": [
@@ -295,7 +305,7 @@
       "titulo": "A Odisseia",
       "tituloOriginal": "The Odyssey",
       "ano": 2026,
-      "bilheteria": 1806999435,
+      "bilheteria": 1812328310,
       "poster": "/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg",
       "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=BR",
       "assinatura": [
@@ -1797,6 +1807,11 @@
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
         },
         {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
+        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -3107,11 +3122,6 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 2156,
@@ -6540,7 +6550,7 @@
       "tituloOriginal": "Transformers",
       "ano": 2007,
       "bilheteria": 709709780,
-      "poster": "/8YyaPO2MwMhHtuuFDhj80wt7CFv.jpg",
+      "poster": "/gaYc96kvG5F8NCnTWEZSooZKp3K.jpg",
       "link": "https://www.themoviedb.org/movie/1858-transformers/watch?locale=BR",
       "assinatura": [
         {
@@ -7231,6 +7241,11 @@
       "link": "https://www.themoviedb.org/movie/49444-kung-fu-panda-2/watch?locale=BR",
       "assinatura": [
         {
+          "id": 8,
+          "nome": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        },
+        {
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
@@ -7239,6 +7254,11 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
+        },
+        {
+          "id": 1796,
+          "nome": "Netflix Standard with Ads",
+          "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
         },
         {
           "id": 2156,
@@ -7330,11 +7350,6 @@
           "id": 1899,
           "nome": "HBO Max",
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 1825,
@@ -7891,6 +7906,11 @@
       "link": "https://www.themoviedb.org/movie/9502-kung-fu-panda/watch?locale=BR",
       "assinatura": [
         {
+          "id": 8,
+          "nome": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        },
+        {
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
@@ -7899,6 +7919,11 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
+        },
+        {
+          "id": 1796,
+          "nome": "Netflix Standard with Ads",
+          "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
         },
         {
           "id": 2156,
