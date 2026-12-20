@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T14:51:36.852Z",
+  "atualizadoEm": "2026-12-20T15:01:36.928Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -157,6 +157,11 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
@@ -3124,6 +3129,11 @@
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
         },
         {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
+        {
           "id": 2156,
           "nome": "Telecine Amazon Channel",
           "logo": "/jRpdu5KkWx8ZvPCmBY5c4YHhWuK.png"
@@ -3904,11 +3914,6 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 2161,
@@ -5719,6 +5724,11 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png"
+        },
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 1796,
