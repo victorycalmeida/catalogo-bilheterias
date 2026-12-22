@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T18:36:22.236Z",
+  "atualizadoEm": "2026-12-22T16:28:31.777Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -1199,6 +1199,11 @@
           "id": 1899,
           "nome": "HBO Max",
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+        },
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 1825,
@@ -2458,7 +2463,7 @@
       "titulo": "Vingadores: Doutor Destino",
       "tituloOriginal": "Avengers: Doomsday",
       "ano": 2026,
-      "bilheteria": 975000000,
+      "bilheteria": 977551677,
       "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
       "link": "https://www.themoviedb.org/movie/1003596",
       "assinatura": [],
@@ -3439,7 +3444,7 @@
       "tituloOriginal": "Ice Age: Dawn of the Dinosaurs",
       "ano": 2009,
       "bilheteria": 886686817,
-      "poster": "/kaXQMlurbJ6n5u33TRePTXWxPHY.jpg",
+      "poster": "/pffgkuNovOveWiKSKCOsCogWBPQ.jpg",
       "link": "https://www.themoviedb.org/movie/8355-ice-age-dawn-of-the-dinosaurs/watch?locale=BR",
       "assinatura": [
         {
@@ -6568,7 +6573,7 @@
       "tituloOriginal": "Transformers",
       "ano": 2007,
       "bilheteria": 709709780,
-      "poster": "/gaYc96kvG5F8NCnTWEZSooZKp3K.jpg",
+      "poster": "/Vdzjr6r2B0oLVR0z1wiPjYEbXu.jpg",
       "link": "https://www.themoviedb.org/movie/1858-transformers/watch?locale=BR",
       "assinatura": [
         {
