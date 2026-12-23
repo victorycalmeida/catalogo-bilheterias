@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T16:28:31.777Z",
+  "atualizadoEm": "2026-12-23T16:16:17.211Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -1611,6 +1611,19 @@
     },
     {
       "posicao": 43,
+      "tmdbId": 1003596,
+      "titulo": "Vingadores: Doutor Destino",
+      "tituloOriginal": "Avengers: Doomsday",
+      "ano": 2026,
+      "bilheteria": 1100000000,
+      "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+      "link": "https://www.themoviedb.org/movie/1003596",
+      "assinatura": [],
+      "aluguel": [],
+      "compra": []
+    },
+    {
+      "posicao": 44,
       "tmdbId": 49026,
       "titulo": "Batman: O Cavaleiro das Trevas Ressurge",
       "tituloOriginal": "The Dark Knight Rises",
@@ -1656,7 +1669,7 @@
       ]
     },
     {
-      "posicao": 44,
+      "posicao": 45,
       "tmdbId": 475557,
       "titulo": "Coringa",
       "tituloOriginal": "Joker",
@@ -1702,7 +1715,7 @@
       ]
     },
     {
-      "posicao": 45,
+      "posicao": 46,
       "tmdbId": 181812,
       "titulo": "Star Wars: A Ascensão Skywalker",
       "tituloOriginal": "Star Wars: The Rise of Skywalker",
@@ -1721,7 +1734,7 @@
       "compra": []
     },
     {
-      "posicao": 46,
+      "posicao": 47,
       "tmdbId": 301528,
       "titulo": "Toy Story 4",
       "tituloOriginal": "Toy Story 4",
@@ -1740,7 +1753,7 @@
       "compra": []
     },
     {
-      "posicao": 47,
+      "posicao": 48,
       "tmdbId": 10193,
       "titulo": "Toy Story 3",
       "tituloOriginal": "Toy Story 3",
@@ -1759,7 +1772,7 @@
       "compra": []
     },
     {
-      "posicao": 48,
+      "posicao": 49,
       "tmdbId": 58,
       "titulo": "Piratas do Caribe: O Baú da Morte",
       "tituloOriginal": "Pirates of the Caribbean: Dead Man's Chest",
@@ -1778,7 +1791,7 @@
       "compra": []
     },
     {
-      "posicao": 49,
+      "posicao": 50,
       "tmdbId": 1241982,
       "titulo": "Moana 2",
       "tituloOriginal": "Moana 2",
@@ -1797,7 +1810,7 @@
       "compra": []
     },
     {
-      "posicao": 50,
+      "posicao": 51,
       "tmdbId": 329,
       "titulo": "Jurassic Park: O Parque dos Dinossauros",
       "tituloOriginal": "Jurassic Park",
@@ -1868,7 +1881,7 @@
       ]
     },
     {
-      "posicao": 51,
+      "posicao": 52,
       "tmdbId": 330459,
       "titulo": "Rogue One: Uma História Star Wars",
       "tituloOriginal": "Rogue One: A Star Wars Story",
@@ -1887,7 +1900,7 @@
       "compra": []
     },
     {
-      "posicao": 52,
+      "posicao": 53,
       "tmdbId": 420817,
       "titulo": "Aladdin",
       "tituloOriginal": "Aladdin",
@@ -1906,7 +1919,7 @@
       "compra": []
     },
     {
-      "posicao": 53,
+      "posicao": 54,
       "tmdbId": 1865,
       "titulo": "Piratas do Caribe: Navegando em Águas Misteriosas",
       "tituloOriginal": "Pirates of the Caribbean: On Stranger Tides",
@@ -1925,7 +1938,7 @@
       "compra": []
     },
     {
-      "posicao": 54,
+      "posicao": 55,
       "tmdbId": 1893,
       "titulo": "Star Wars: Episódio I - A Ameaça Fantasma",
       "tituloOriginal": "Star Wars: Episode I - The Phantom Menace",
@@ -1944,7 +1957,7 @@
       "compra": []
     },
     {
-      "posicao": 55,
+      "posicao": 56,
       "tmdbId": 552524,
       "titulo": "Lilo & Stitch",
       "tituloOriginal": "Lilo & Stitch",
@@ -1963,7 +1976,7 @@
       "compra": []
     },
     {
-      "posicao": 56,
+      "posicao": 57,
       "tmdbId": 324852,
       "titulo": "Meu Malvado Favorito 3",
       "tituloOriginal": "Despicable Me 3",
@@ -2039,7 +2052,7 @@
       ]
     },
     {
-      "posicao": 57,
+      "posicao": 58,
       "tmdbId": 671,
       "titulo": "Harry Potter e a Pedra Filosofal",
       "tituloOriginal": "Harry Potter and the Philosopher's Stone",
@@ -2095,7 +2108,7 @@
       ]
     },
     {
-      "posicao": 58,
+      "posicao": 59,
       "tmdbId": 127380,
       "titulo": "Procurando Dory",
       "tituloOriginal": "Finding Dory",
@@ -2114,7 +2127,7 @@
       "compra": []
     },
     {
-      "posicao": 59,
+      "posicao": 60,
       "tmdbId": 936075,
       "titulo": "Michael",
       "tituloOriginal": "Michael",
@@ -2127,6 +2140,11 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+        },
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 2100,
@@ -2160,7 +2178,7 @@
       ]
     },
     {
-      "posicao": 60,
+      "posicao": 61,
       "tmdbId": 269149,
       "titulo": "Zootopia: Essa Cidade é o Bicho",
       "tituloOriginal": "Zootopia",
@@ -2179,7 +2197,7 @@
       "compra": []
     },
     {
-      "posicao": 61,
+      "posicao": 62,
       "tmdbId": 12155,
       "titulo": "Alice no País das Maravilhas",
       "tituloOriginal": "Alice in Wonderland",
@@ -2198,7 +2216,7 @@
       "compra": []
     },
     {
-      "posicao": 62,
+      "posicao": 63,
       "tmdbId": 49051,
       "titulo": "O Hobbit: Uma Jornada Inesperada",
       "tituloOriginal": "The Hobbit: An Unexpected Journey",
@@ -2249,7 +2267,7 @@
       ]
     },
     {
-      "posicao": 63,
+      "posicao": 64,
       "tmdbId": 1226863,
       "titulo": "Super Mario Galaxy: O Filme",
       "tituloOriginal": "The Super Mario Galaxy Movie",
@@ -2300,7 +2318,7 @@
       ]
     },
     {
-      "posicao": 64,
+      "posicao": 65,
       "tmdbId": 155,
       "titulo": "Batman: O Cavaleiro das Trevas",
       "tituloOriginal": "The Dark Knight",
@@ -2361,7 +2379,7 @@
       ]
     },
     {
-      "posicao": 65,
+      "posicao": 66,
       "tmdbId": 507086,
       "titulo": "Jurassic World: Domínio",
       "tituloOriginal": "Jurassic World Dominion",
@@ -2407,7 +2425,7 @@
       ]
     },
     {
-      "posicao": 66,
+      "posicao": 67,
       "tmdbId": 353486,
       "titulo": "Jumanji: Bem-Vindo à Selva",
       "tituloOriginal": "Jumanji: Welcome to the Jungle",
@@ -2456,19 +2474,6 @@
           "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ]
-    },
-    {
-      "posicao": 67,
-      "tmdbId": 1003596,
-      "titulo": "Vingadores: Doutor Destino",
-      "tituloOriginal": "Avengers: Doomsday",
-      "ano": 2026,
-      "bilheteria": 977551677,
-      "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "link": "https://www.themoviedb.org/movie/1003596",
-      "assinatura": [],
-      "aluguel": [],
-      "compra": []
     },
     {
       "posicao": 68,
@@ -3927,6 +3932,11 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+        },
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 2161,
@@ -6361,6 +6371,11 @@
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
         },
         {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
+        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -7611,6 +7626,11 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+        },
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 2161,
