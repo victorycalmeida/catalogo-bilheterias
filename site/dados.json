@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T16:16:17.211Z",
+  "atualizadoEm": "2026-12-24T16:07:25.156Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -320,7 +320,18 @@
           "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         }
       ],
-      "aluguel": [],
+      "aluguel": [
+        {
+          "id": 2,
+          "nome": "Apple TV Store",
+          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+        }
+      ],
       "compra": [
         {
           "id": 2,
@@ -714,11 +725,6 @@
       "link": "https://www.themoviedb.org/movie/502356-the-super-mario-bros-movie/watch?locale=BR",
       "assinatura": [
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
           "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png"
@@ -1102,6 +1108,19 @@
     },
     {
       "posicao": 33,
+      "tmdbId": 1003596,
+      "titulo": "Vingadores: Doutor Destino",
+      "tituloOriginal": "Avengers: Doomsday",
+      "ano": 2026,
+      "bilheteria": 1171440792,
+      "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+      "link": "https://www.themoviedb.org/movie/1003596",
+      "assinatura": [],
+      "aluguel": [],
+      "compra": []
+    },
+    {
+      "posicao": 34,
       "tmdbId": 211672,
       "titulo": "Minions",
       "tituloOriginal": "Minions",
@@ -1167,7 +1186,7 @@
       ]
     },
     {
-      "posicao": 34,
+      "posicao": 35,
       "tmdbId": 271110,
       "titulo": "Capitão América: Guerra Civil",
       "tituloOriginal": "Captain America: Civil War",
@@ -1186,7 +1205,7 @@
       "compra": []
     },
     {
-      "posicao": 35,
+      "posicao": 36,
       "tmdbId": 297802,
       "titulo": "Aquaman",
       "tituloOriginal": "Aquaman",
@@ -1242,7 +1261,7 @@
       ]
     },
     {
-      "posicao": 36,
+      "posicao": 37,
       "tmdbId": 1084244,
       "titulo": "Toy Story 5",
       "tituloOriginal": "Toy Story 5",
@@ -1261,7 +1280,7 @@
       "compra": []
     },
     {
-      "posicao": 37,
+      "posicao": 38,
       "tmdbId": 429617,
       "titulo": "Homem-Aranha: Longe de Casa",
       "tituloOriginal": "Spider-Man: Far From Home",
@@ -1337,7 +1356,7 @@
       ]
     },
     {
-      "posicao": 38,
+      "posicao": 39,
       "tmdbId": 299537,
       "titulo": "Capitã Marvel",
       "tituloOriginal": "Captain Marvel",
@@ -1356,7 +1375,7 @@
       "compra": []
     },
     {
-      "posicao": 39,
+      "posicao": 40,
       "tmdbId": 38356,
       "titulo": "Transformers: O Lado Oculto da Lua",
       "tituloOriginal": "Transformers: Dark of the Moon",
@@ -1427,7 +1446,7 @@
       ]
     },
     {
-      "posicao": 40,
+      "posicao": 41,
       "tmdbId": 122,
       "titulo": "O Senhor dos Anéis: O Retorno do Rei",
       "tituloOriginal": "The Lord of the Rings: The Return of the King",
@@ -1488,7 +1507,7 @@
       ]
     },
     {
-      "posicao": 41,
+      "posicao": 42,
       "tmdbId": 37724,
       "titulo": "007: Operação Skyfall",
       "tituloOriginal": "Skyfall",
@@ -1539,7 +1558,7 @@
       ]
     },
     {
-      "posicao": 42,
+      "posicao": 43,
       "tmdbId": 91314,
       "titulo": "Transformers: A Era da Extinção",
       "tituloOriginal": "Transformers: Age of Extinction",
@@ -1608,19 +1627,6 @@
           "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ]
-    },
-    {
-      "posicao": 43,
-      "tmdbId": 1003596,
-      "titulo": "Vingadores: Doutor Destino",
-      "tituloOriginal": "Avengers: Doomsday",
-      "ano": 2026,
-      "bilheteria": 1100000000,
-      "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "link": "https://www.themoviedb.org/movie/1003596",
-      "assinatura": [],
-      "aluguel": [],
-      "compra": []
     },
     {
       "posicao": 44,
@@ -7628,11 +7634,6 @@
           "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 2161,
           "nome": "Sony One Amazon Channel",
           "logo": "/COoISLyfBkZ9Vgr5NbjmnxacSb.png"
@@ -7658,11 +7659,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
