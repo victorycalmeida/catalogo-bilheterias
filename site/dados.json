@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T16:07:25.156Z",
+  "atualizadoEm": "2026-12-25T16:13:19.170Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -52,7 +52,7 @@
       "titulo": "Homem-Aranha: Um Novo Dia",
       "tituloOriginal": "Spider-Man: Brand New Day",
       "ano": 2026,
-      "bilheteria": 2533083000,
+      "bilheteria": 2541099782,
       "poster": "/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
       "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BR",
       "assinatura": [
@@ -984,6 +984,19 @@
     },
     {
       "posicao": 30,
+      "tmdbId": 1003596,
+      "titulo": "Vingadores: Doutor Destino",
+      "tituloOriginal": "Avengers: Doomsday",
+      "ano": 2026,
+      "bilheteria": 1253039013,
+      "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+      "link": "https://www.themoviedb.org/movie/1003596",
+      "assinatura": [],
+      "aluguel": [],
+      "compra": []
+    },
+    {
+      "posicao": 31,
       "tmdbId": 260513,
       "titulo": "Os Incríveis 2",
       "tituloOriginal": "Incredibles 2",
@@ -1002,7 +1015,7 @@
       "compra": []
     },
     {
-      "posicao": 31,
+      "posicao": 32,
       "tmdbId": 337339,
       "titulo": "Velozes & Furiosos 8",
       "tituloOriginal": "The Fate of the Furious",
@@ -1088,7 +1101,7 @@
       ]
     },
     {
-      "posicao": 32,
+      "posicao": 33,
       "tmdbId": 68721,
       "titulo": "Homem de Ferro 3",
       "tituloOriginal": "Iron Man 3",
@@ -1103,19 +1116,6 @@
           "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
         }
       ],
-      "aluguel": [],
-      "compra": []
-    },
-    {
-      "posicao": 33,
-      "tmdbId": 1003596,
-      "titulo": "Vingadores: Doutor Destino",
-      "tituloOriginal": "Avengers: Doomsday",
-      "ano": 2026,
-      "bilheteria": 1171440792,
-      "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "link": "https://www.themoviedb.org/movie/1003596",
-      "assinatura": [],
       "aluguel": [],
       "compra": []
     },
@@ -1266,7 +1266,7 @@
       "titulo": "Toy Story 5",
       "tituloOriginal": "Toy Story 5",
       "ano": 2026,
-      "bilheteria": 1148032461,
+      "bilheteria": 1149382073,
       "poster": "/jTN1hdfP88Km63waezqIN1uUqT3.jpg",
       "link": "https://www.themoviedb.org/movie/1084244-toy-story-5/watch?locale=BR",
       "assinatura": [
@@ -2278,7 +2278,7 @@
       "titulo": "Super Mario Galaxy: O Filme",
       "tituloOriginal": "The Super Mario Galaxy Movie",
       "ano": 2026,
-      "bilheteria": 1012203331,
+      "bilheteria": 1012633975,
       "poster": "/b3WeTp42eJSRuE4UZfyPCOJW4c.jpg",
       "link": "https://www.themoviedb.org/movie/1226863-the-super-mario-galaxy-movie/watch?locale=BR",
       "assinatura": [
@@ -3224,6 +3224,11 @@
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
         },
         {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+        },
+        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -3970,11 +3975,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
@@ -6377,11 +6377,6 @@
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -6888,7 +6883,7 @@
       "titulo": "O Diabo Veste Prada 2",
       "tituloOriginal": "The Devil Wears Prada 2",
       "ano": 2026,
-      "bilheteria": 691379651,
+      "bilheteria": 693492689,
       "poster": "/50yWyY981TyUHhoxxSEKwO70FmQ.jpg",
       "link": "https://www.themoviedb.org/movie/1314481-the-devil-wears-prada-2/watch?locale=BR",
       "assinatura": [
@@ -7659,6 +7654,11 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
         }
       ],
       "compra": [
