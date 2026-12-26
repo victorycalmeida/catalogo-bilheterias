@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T16:13:19.170Z",
+  "atualizadoEm": "2026-12-26T15:30:18.975Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -555,6 +555,11 @@
       "link": "https://www.themoviedb.org/movie/361743-top-gun-maverick/watch?locale=BR",
       "assinatura": [
         {
+          "id": 8,
+          "nome": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        },
+        {
           "id": 531,
           "nome": "Paramount Plus",
           "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
@@ -568,6 +573,11 @@
           "id": 582,
           "nome": "Paramount+ Amazon Channel",
           "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+        },
+        {
+          "id": 1796,
+          "nome": "Netflix Standard with Ads",
+          "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
         },
         {
           "id": 2303,
@@ -3224,11 +3234,6 @@
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -5821,11 +5826,6 @@
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-        },
-        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -8052,11 +8052,6 @@
           "id": 1899,
           "nome": "HBO Max",
           "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
         },
         {
           "id": 1825,
