@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T16:56:41.218Z",
+  "atualizadoEm": "2026-12-30T18:07:00.330Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -450,7 +450,7 @@
       "titulo": "Vingadores: Doutor Destino",
       "tituloOriginal": "Avengers: Doomsday",
       "ano": 2026,
-      "bilheteria": 1545183377,
+      "bilheteria": 1591808266,
       "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
       "link": "https://www.themoviedb.org/movie/1003596",
       "assinatura": [],
@@ -1644,9 +1644,19 @@
           "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
         },
         {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
+        },
+        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
+        },
+        {
+          "id": 1889,
+          "nome": "Universal+ Amazon Channel",
+          "logo": "/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
         }
       ],
       "aluguel": [
@@ -2148,11 +2158,6 @@
           "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
-        },
-        {
           "id": 2100,
           "nome": "Amazon Prime Video with Ads",
           "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
@@ -2504,6 +2509,11 @@
       "poster": "/s8BefU3RIJrfipTpsDtOiatlp8j.jpg",
       "link": "https://www.themoviedb.org/movie/519182-despicable-me-4/watch?locale=BR",
       "assinatura": [
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
+        },
         {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
@@ -4431,7 +4441,13 @@
       "bilheteria": 823970682,
       "poster": "/ujQthWB6c0ojlARk28NSTmqidbF.jpg",
       "link": "https://www.themoviedb.org/movie/297762-wonder-woman/watch?locale=BR",
-      "assinatura": [],
+      "assinatura": [
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
+        }
+      ],
       "aluguel": [
         {
           "id": 2,
@@ -6137,11 +6153,6 @@
           "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
-        },
-        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
@@ -6490,11 +6501,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
         }
       ],
       "compra": [
