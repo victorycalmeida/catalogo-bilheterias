@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T18:07:00.330Z",
+  "atualizadoEm": "2026-12-31T16:57:44.326Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -4441,13 +4441,7 @@
       "bilheteria": 823970682,
       "poster": "/ujQthWB6c0ojlARk28NSTmqidbF.jpg",
       "link": "https://www.themoviedb.org/movie/297762-wonder-woman/watch?locale=BR",
-      "assinatura": [
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
-        }
-      ],
+      "assinatura": [],
       "aluguel": [
         {
           "id": 2,
@@ -6501,6 +6495,11 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+        },
+        {
+          "id": 10,
+          "nome": "Amazon Video",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
         }
       ],
       "compra": [
@@ -7673,11 +7672,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
         }
       ],
       "compra": [
