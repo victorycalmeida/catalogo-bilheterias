@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T16:57:44.326Z",
+  "atualizadoEm": "2027-01-01T17:04:54.055Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -366,6 +366,19 @@
     },
     {
       "posicao": 13,
+      "tmdbId": 1003596,
+      "titulo": "Vingadores: Doutor Destino",
+      "tituloOriginal": "Avengers: Doomsday",
+      "ano": 2026,
+      "bilheteria": 1681636133,
+      "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+      "link": "https://www.themoviedb.org/movie/1003596",
+      "assinatura": [],
+      "aluguel": [],
+      "compra": []
+    },
+    {
+      "posicao": 14,
       "tmdbId": 135397,
       "titulo": "Jurassic World: O Mundo dos Dinossauros",
       "tituloOriginal": "Jurassic World",
@@ -426,7 +439,7 @@
       ]
     },
     {
-      "posicao": 14,
+      "posicao": 15,
       "tmdbId": 420818,
       "titulo": "O Rei Leão",
       "tituloOriginal": "The Lion King",
@@ -441,19 +454,6 @@
           "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png"
         }
       ],
-      "aluguel": [],
-      "compra": []
-    },
-    {
-      "posicao": 15,
-      "tmdbId": 1003596,
-      "titulo": "Vingadores: Doutor Destino",
-      "tituloOriginal": "Avengers: Doomsday",
-      "ano": 2026,
-      "bilheteria": 1591808266,
-      "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "link": "https://www.themoviedb.org/movie/1003596",
-      "assinatura": [],
       "aluguel": [],
       "compra": []
     },
@@ -1390,6 +1390,11 @@
           "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
         {
+          "id": 119,
+          "nome": "Amazon Prime Video",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
           "id": 337,
           "nome": "Disney Plus",
           "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png"
@@ -1413,6 +1418,11 @@
           "id": 2303,
           "nome": "Paramount Plus Premium",
           "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
+        },
+        {
+          "id": 2100,
+          "nome": "Amazon Prime Video with Ads",
+          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
         },
         {
           "id": 1889,
@@ -1573,6 +1583,11 @@
           "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
         {
+          "id": 119,
+          "nome": "Amazon Prime Video",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
           "id": 337,
           "nome": "Disney Plus",
           "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png"
@@ -1596,6 +1611,11 @@
           "id": 2303,
           "nome": "Paramount Plus Premium",
           "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
+        },
+        {
+          "id": 2100,
+          "nome": "Amazon Prime Video with Ads",
+          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
         },
         {
           "id": 1889,
@@ -2509,11 +2529,6 @@
       "poster": "/s8BefU3RIJrfipTpsDtOiatlp8j.jpg",
       "link": "https://www.themoviedb.org/movie/519182-despicable-me-4/watch?locale=BR",
       "assinatura": [
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
-        },
         {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
@@ -3963,11 +3978,6 @@
           "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
-        },
-        {
           "id": 2161,
           "nome": "Sony One Amazon Channel",
           "logo": "/ofyfDA1773lJ4Ti1E3VonJo6upx.png"
@@ -4240,6 +4250,11 @@
           "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
         {
+          "id": 119,
+          "nome": "Amazon Prime Video",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
           "id": 337,
           "nome": "Disney Plus",
           "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png"
@@ -4263,6 +4278,11 @@
           "id": 2303,
           "nome": "Paramount Plus Premium",
           "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
+        },
+        {
+          "id": 2100,
+          "nome": "Amazon Prime Video with Ads",
+          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
         },
         {
           "id": 1889,
@@ -6324,11 +6344,6 @@
           "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
-        },
-        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
@@ -6616,6 +6631,11 @@
           "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         },
         {
+          "id": 119,
+          "nome": "Amazon Prime Video",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
           "id": 337,
           "nome": "Disney Plus",
           "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png"
@@ -6639,6 +6659,11 @@
           "id": 2303,
           "nome": "Paramount Plus Premium",
           "logo": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
+        },
+        {
+          "id": 2100,
+          "nome": "Amazon Prime Video with Ads",
+          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
         },
         {
           "id": 1889,
