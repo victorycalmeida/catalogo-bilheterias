@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T17:04:54.055Z",
+  "atualizadoEm": "2027-01-02T15:58:03.088Z",
   "regiao": "BR",
   "filmes": [
     {
@@ -8,7 +8,7 @@
       "titulo": "Vingadores: Ultimato",
       "tituloOriginal": "Avengers: Endgame",
       "ano": 2019,
-      "bilheteria": 2942661253,
+      "bilheteria": 2942778152,
       "poster": "/q6725aR8Zs4IwGMXzZT8aC8lh41.jpg",
       "link": "https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=BR",
       "assinatura": [
@@ -191,6 +191,11 @@
           "id": 337,
           "nome": "Disney Plus",
           "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+        },
+        {
+          "id": 2156,
+          "nome": "Telecine Amazon Channel",
+          "logo": "/3myLHYKp7kSjOZIYJecaNEaNJSY.png"
         }
       ],
       "aluguel": [],
@@ -1315,16 +1320,6 @@
           "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
-        },
-        {
-          "id": 2243,
-          "nome": "Apple TV Amazon Channel",
-          "logo": "/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
-        },
-        {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
           "logo": "/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
@@ -1527,14 +1522,14 @@
       "link": "https://www.themoviedb.org/movie/37724-skyfall/watch?locale=BR",
       "assinatura": [
         {
-          "id": 119,
-          "nome": "Amazon Prime Video",
-          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          "id": 2142,
+          "nome": "MGM+ Apple TV Channel",
+          "logo": "/yClT9jNAIkcURgRTisPvtHPlJcS.png"
         },
         {
-          "id": 2100,
-          "nome": "Amazon Prime Video with Ads",
-          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          "id": 2141,
+          "nome": "MGM Plus Amazon Channel",
+          "logo": "/8QQtE9qpTIBxTYdvKRcwHOYfklo.png"
         },
         {
           "id": 1889,
@@ -2257,16 +2252,6 @@
       "link": "https://www.themoviedb.org/movie/49051-the-hobbit-an-unexpected-journey/watch?locale=BR",
       "assinatura": [
         {
-          "id": 119,
-          "nome": "Amazon Prime Video",
-          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-        },
-        {
-          "id": 2100,
-          "nome": "Amazon Prime Video with Ads",
-          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
-        },
-        {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
           "logo": "/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
@@ -2751,16 +2736,6 @@
       "link": "https://www.themoviedb.org/movie/57158-the-hobbit-the-desolation-of-smaug/watch?locale=BR",
       "assinatura": [
         {
-          "id": 119,
-          "nome": "Amazon Prime Video",
-          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-        },
-        {
-          "id": 2100,
-          "nome": "Amazon Prime Video with Ads",
-          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
-        },
-        {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
           "logo": "/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
@@ -2801,16 +2776,6 @@
       "poster": "/wRKwrfQ7p0ttrb09G3mcOSyN1pk.jpg",
       "link": "https://www.themoviedb.org/movie/122917-the-hobbit-the-battle-of-the-five-armies/watch?locale=BR",
       "assinatura": [
-        {
-          "id": 119,
-          "nome": "Amazon Prime Video",
-          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-        },
-        {
-          "id": 2100,
-          "nome": "Amazon Prime Video with Ads",
-          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
-        },
         {
           "id": 1889,
           "nome": "Universal+ Amazon Channel",
@@ -3191,11 +3156,6 @@
           "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
-        },
-        {
           "id": 2156,
           "nome": "Telecine Amazon Channel",
           "logo": "/3myLHYKp7kSjOZIYJecaNEaNJSY.png"
@@ -3341,11 +3301,6 @@
           "id": 2100,
           "nome": "Amazon Prime Video with Ads",
           "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
-        },
-        {
-          "id": 1889,
-          "nome": "Universal+ Amazon Channel",
-          "logo": "/u295y5GvjjGwWx77rVIHXY1Fg9H.png"
         }
       ],
       "aluguel": [],
@@ -3444,11 +3399,6 @@
           "id": 1899,
           "nome": "HBO Max",
           "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
         },
         {
           "id": 1825,
@@ -3577,14 +3527,14 @@
       "link": "https://www.themoviedb.org/movie/206647-spectre/watch?locale=BR",
       "assinatura": [
         {
-          "id": 119,
-          "nome": "Amazon Prime Video",
-          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          "id": 2142,
+          "nome": "MGM+ Apple TV Channel",
+          "logo": "/yClT9jNAIkcURgRTisPvtHPlJcS.png"
         },
         {
-          "id": 2100,
-          "nome": "Amazon Prime Video with Ads",
-          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          "id": 2141,
+          "nome": "MGM Plus Amazon Channel",
+          "logo": "/8QQtE9qpTIBxTYdvKRcwHOYfklo.png"
         },
         {
           "id": 1889,
@@ -3976,6 +3926,11 @@
           "id": 119,
           "nome": "Amazon Prime Video",
           "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+        },
+        {
+          "id": 484,
+          "nome": "Claro tv+",
+          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
         },
         {
           "id": 2161,
@@ -4532,11 +4487,6 @@
           "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png"
         },
         {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
-        },
-        {
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
@@ -4807,11 +4757,6 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png"
-        },
-        {
-          "id": 2156,
-          "nome": "Telecine Amazon Channel",
-          "logo": "/3myLHYKp7kSjOZIYJecaNEaNJSY.png"
         }
       ],
       "aluguel": [
@@ -5280,14 +5225,14 @@
       "link": "https://www.themoviedb.org/movie/370172-no-time-to-die/watch?locale=BR",
       "assinatura": [
         {
-          "id": 119,
-          "nome": "Amazon Prime Video",
-          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          "id": 2142,
+          "nome": "MGM+ Apple TV Channel",
+          "logo": "/yClT9jNAIkcURgRTisPvtHPlJcS.png"
         },
         {
-          "id": 2100,
-          "nome": "Amazon Prime Video with Ads",
-          "logo": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          "id": 2141,
+          "nome": "MGM Plus Amazon Channel",
+          "logo": "/8QQtE9qpTIBxTYdvKRcwHOYfklo.png"
         },
         {
           "id": 1889,
@@ -5660,11 +5605,6 @@
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
-        },
-        {
-          "id": 2161,
-          "nome": "Sony One Amazon Channel",
-          "logo": "/ofyfDA1773lJ4Ti1E3VonJo6upx.png"
         }
       ],
       "aluguel": [
@@ -5796,11 +5736,6 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png"
-        },
-        {
-          "id": 484,
-          "nome": "Claro tv+",
-          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png"
         },
         {
           "id": 1796,
@@ -5937,11 +5872,6 @@
           "id": 167,
           "nome": "Claro video",
           "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png"
-        },
-        {
-          "id": 2156,
-          "nome": "Telecine Amazon Channel",
-          "logo": "/3myLHYKp7kSjOZIYJecaNEaNJSY.png"
         },
         {
           "id": 2100,
@@ -6158,7 +6088,7 @@
       "tituloOriginal": "Dune: Part Two",
       "ano": 2024,
       "bilheteria": 731279622,
-      "poster": "/4wjhyGxI1DWjwTQvJsSWcjp0n6F.jpg",
+      "poster": "/8LJJjLjAzAwXS40S5mx79PJ2jSs.jpg",
       "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=BR",
       "assinatura": [
         {
@@ -6289,11 +6219,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
         }
       ],
       "compra": [
@@ -6413,11 +6338,6 @@
           "id": 1825,
           "nome": "HBO Max Amazon Channel",
           "logo": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
-        },
-        {
-          "id": 2161,
-          "nome": "Sony One Amazon Channel",
-          "logo": "/ofyfDA1773lJ4Ti1E3VonJo6upx.png"
         }
       ],
       "aluguel": [
@@ -6595,11 +6515,6 @@
           "id": 2,
           "nome": "Apple TV Store",
           "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-        },
-        {
-          "id": 10,
-          "nome": "Amazon Video",
-          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
         }
       ],
       "compra": [
@@ -6897,22 +6812,12 @@
           "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png"
         },
         {
-          "id": 2,
-          "nome": "Apple TV Store",
-          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-        },
-        {
           "id": 10,
           "nome": "Amazon Video",
           "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
         }
       ],
       "compra": [
-        {
-          "id": 2,
-          "nome": "Apple TV Store",
-          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-        },
         {
           "id": 10,
           "nome": "Amazon Video",
